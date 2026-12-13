@@ -25,6 +25,3 @@ pip install -r requirements.txt
 python train.py
 streamlit run app.py
 ```
-
-## Future improvements
-Try Random Forest or XGBoost, use sentence embeddings, and add explainability with SHAP.
